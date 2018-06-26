@@ -8,5 +8,5 @@ Here are some instructions for compiling Optimization Services (on Linux):
 5. Run 
 `./configure --enable-shared --prefix=/opt/OS-2.10 COIN_SKIP_PROJECTS="DyLP SYMPHONY" `
 Add `--enable-debug for creating a version for debugging`. Replace `/opt/OS-2.10` with the path to where you want to install the libraries and executables.
-6. make 
-7. make install (may need sudo, depending on where you want to install the files).
+6. Run `make` or `make -j8` to compile using eight treads.
+7. Run `make install` (may need sudo, depending on where you want to install the files).
