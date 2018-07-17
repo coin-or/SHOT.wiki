@@ -10,3 +10,9 @@ Here are some instructions for compiling Optimization Services (on Linux):
 Add `--enable-debug for creating a version for debugging`. Replace `/opt/OS-2.10` with the path to where you want to install the libraries and executables.
 6. Run `make` or `make -j8` to compile using eight treads.
 7. Run `make install` (may need sudo, depending on where you want to install the files).
+
+
+## Fixes for IPOPT random number generator compilation errors
+
+See https://list.coin-or.org/pipermail/ipopt/2015-July/004087.html
+
